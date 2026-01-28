@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ORVANE — ZenStone DUO</title>
+  <meta name="description" content="ORVANE ZenStone DUO: pack de 2 alfombras de baño de piedra diatomita de secado rápido, alta absorción y diseño minimalista." />
+  <meta name="theme-color" content="#6D28D9" />
+
+  <style>
+    :root{
+      --bg0:#070A12;
+      --bg1:#0B1022;
+      --card: rgba(255,255,255,.06);
+      --stroke: rgba(255,255,255,.12);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.72);
+
+      /* Vibrant + trending gradient accents */
+      --a:#7C3AED;   /* violet */
+      --b:#06B6D4;   /* cyan */
+      --c:#22C55E;   /* green */
+      --d:#F97316;   /* orange */
+
+      --radius: 18px;
+      --shadow: 0 18px 60px rgba(0,0,0,.45);
+      --max: 1120px;
+
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 15% 10%, rgba(124,58,237,.35), transparent 60%),
+        radial-gradient(900px 700px at 85% 20%, rgba(6,182,212,.28), transparent 60%),
+        radial-gradient(900px 700px at 65% 85%, rgba(34,197,94,.18), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1) 55%, #05060B);
+      overflow-x:hidden;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .wrap{ max-width:var(--max); margin:0 auto; padding: 24px; }
+
+    /* Top nav */
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(14px);
+      background: rgba(7,10,18,.55);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:16px;
+      padding: 14px 24px;
+      max-width:var(--max);
+      margin:0 auto;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      font-weight:700;
+      font-size: 14px;
+    }
+    .logo{
+      width:34px; height:34px; border-radius: 12px;
+      background:
+        radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.9), rgba(255,255,255,.0) 55%),
+        conic-gradient(from 210deg, var(--a), var(--b), var(--c), var(--d), var(--a));
+      box-shadow: 0 10px 30px rgba(124,58,237,.25);
+      border: 1px solid rgba(255,255,255,.16);
+    }
+    nav a{
+      font-size:14px;
+      color: var(--muted);
+      padding:10px 10px;
+      border-radius: 12px;
+      transition: .18s ease;
+      display:inline-flex; align-items:center; gap:8px;
+    }
+    nav a:hover{ color: var(--text); background: rgba(255,255,255,.06); }
+    .cta{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background:
+        linear-gradient(135deg, rgba(124,58,237,.9), rgba(6,182,212,.75));
+      box-shadow: 0 16px 40px rgba(6,182,212,.15);
+      color:white;
+      font-weight:700;
+      font-size: 14px;
+      transition: transform .15s ease;
+      white-space: nowrap;
+    }
+    .cta:hover{ transform: translateY(-1px); }
+    .menu{
+      display:flex; align-items:center; gap:6px; flex-wrap:wrap;
+    }
+
+    /* Hero */
+    .hero{
+      padding: 34px 0 10px;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 22px;
+      align-items:stretch;
+    }
+    .panel{
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .panel::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(800px 500px at 20% 10%, rgba(124,58,237,.25), transparent 60%),
+        radial-gradient(700px 500px at 90% 30%, rgba(6,182,212,.20), transparent 60%),
+        radial-gradient(700px 500px at 50% 95%, rgba(249,115,22,.12), transparent 60%);
+      pointer-events:none;
+      filter: blur(0px);
+      z-index:0;
+    }
+    .panel > *{ position:relative; z-index:1; }
+
+    .heroMain{ padding: 26px; }
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      font-size: 13px; color: var(--muted);
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      margin-bottom: 14px;
+    }
+    .dot{
+      width:9px; height:9px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--b), var(--a));
+      box-shadow: 0 0 0 4px rgba(6,182,212,.12);
+    }
+    h1{
+      margin: 0 0 10px;
+      font-size: clamp(34px, 4.2vw, 54px);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+    .sub{
+      margin:0 0 18px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.55;
+      max-width: 60ch;
+    }
+    .badges{
+      display:flex; gap:10px; flex-wrap:wrap;
+      margin: 14px 0 20px;
+    }
+    .badge{
+      font-size: 13px;
+      color: rgba(255,255,255,.86);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    .heroActions{
+      display:flex; gap:10px; flex-wrap:wrap;
+      margin-top: 10px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      font-weight:700;
+      font-size: 14px;
+      transition: .18s ease;
+    }
+    .btn:hover{ background: rgba(255,255,255,.09); transform: translateY(-1px); }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(124,58,237,.95), rgba(6,182,212,.75));
+      border-color: rgba(255,255,255,.18);
+      color:white;
+    }
+
+    /* Product card */
+    .heroSide{
+      padding: 22px;
+      display:flex;
+      flex-direction:column;
+      gap: 14px;
+    }
+    .productVisual{
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.12);
+      background:
+        radial-gradient(240px 240px at 25% 25%, rgba(6,182,212,.28), transparent 60%),
+        radial-gradient(280px 280px at 80% 40%, rgba(124,58,237,.25), transparent 60%),
+        linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      padding: 16px;
+      min-height: 180px;
+      display:flex; align-items:flex-end; justify-content:space-between;
+      overflow:hidden;
+      position:relative;
+    }
+    .stone{
+      position:absolute;
+      inset:auto auto -30px -30px;
+      width: 180px; height: 180px;
+      border-radius: 40px;
+      background:
+        radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.65), transparent 60%),
+        radial-gradient(90px 90px at 60% 30%, rgba(255,255,255,.10), transparent 65%),
+        linear-gradient(135deg, rgba(255,255,255,.18), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.14);
+      transform: rotate(-10deg);
+      box-shadow: 0 30px 80px rgba(0,0,0,.35);
+    }
+    .stone:nth-child(2){
+      inset:auto -40px -46px auto;
+      width: 210px; height: 210px;
+      transform: rotate(14deg);
+      opacity:.9;
+    }
+    .pvText{
+      position:relative;
+      z-index:2;
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    .pvTitle{
+      font-weight:800;
+      letter-spacing:-.02em;
+      font-size: 16px;
+    }
+    .pvMeta{
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .miniGrid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .mini{
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      padding: 14px;
+      min-height: 86px;
+    }
+    .mini strong{ display:block; font-size: 13px; }
+    .mini span{ display:block; color: var(--muted); font-size: 13px; margin-top: 6px; line-height: 1.35; }
+
+    /* Sections */
+    section{ padding: 18px 0; }
+    .sectionTitle{
+      font-size: 20px;
+      margin: 0 0 12px;
+      letter-spacing:-.02em;
+    }
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .card{
+      padding: 18px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+    }
+    .card p{ margin: 0; color: var(--muted); line-height: 1.6; font-size: 14.5px; }
+    .list{
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display:flex;
+      flex-direction:column;
+      gap: 10px;
+    }
+    .li{
+      padding: 12px 12px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.12);
+      border-radius: 16px;
+      display:flex; gap:12px;
+      align-items:flex-start;
+    }
+    .icon{
+      width: 28px; height: 28px;
+      flex: 0 0 28px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(6,182,212,.95), rgba(124,58,237,.85));
+      display:grid; place-items:center;
+      border: 1px solid rgba(255,255,255,.14);
+      box-shadow: 0 12px 30px rgba(6,182,212,.12);
+      font-weight: 900;
+    }
+    .liText{
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .liText b{ color: var(--text); font-weight: 800; }
+
+    /* Footer */
+    footer{
+      margin-top: 22px;
+      padding: 24px 0 50px;
+      color: rgba(255,255,255,.62);
+      font-size: 13px;
+    }
+    .foot{
+      border-top: 1px solid rgba(255,255,255,.10);
+      padding-top: 18px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+    }
+    .toast{
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,.65);
+      border: 1px solid rgba(255,255,255,.12);
+      color: rgba(255,255,255,.92);
+      padding: 10px 12px;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      pointer-events:none;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    .toast.show{
+      opacity:1;
+      transform: translateX(-50%) translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .heroGrid{ grid-template-columns: 1fr; }
+      .grid2{ grid-template-columns: 1fr; }
+      nav{ display:none; } /* simple mobile: hide links */
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>ORVANE</div>
+    </div>
+
+    <nav class="menu" aria-label="Navegación principal">
+      <a href="#producto">Producto</a>
+      <a href="#instrucciones">Instrucciones</a>
+      <a href="#garantia">Garantía</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <a class="cta" href="#contacto" aria-label="Ir a contacto">Hablar con ORVANE →</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="inicio">
+    <div class="heroGrid">
+      <div class="panel heroMain">
+        <div class="kicker"><span class="dot" aria-hidden="true"></span> Hogar · Bienestar · Diseño consciente</div>
+        <h1>ZenStone DUO</h1>
+        <p class="sub">
+          Pack de 2 alfombras de baño de piedra diatomita: absorción alta, secado rápido y una estética
+          minimalista que aporta orden y calma a tu rutina.
+        </p>
+
+        <div class="badges" aria-label="Valores de marca">
+          <div class="badge">Simplicidad</div>
+          <div class="badge">Calidad</div>
+          <div class="badge">Funcionalidad</div>
+          <div class="badge">Honestidad</div>
+        </div>
+
+        <div class="heroActions">
+          <a class="btn primary" href="#instrucciones">Ver instrucciones</a>
+          <button class="btn" type="button" id="copyEmailBtn" aria-label="Copiar email de contacto">
+            Copiar email
+          </button>
+          <a class="btn" href="#producto">Detalles del producto</a>
+        </div>
+      </div>
+
+      <aside class="panel heroSide" aria-label="Resumen del producto">
+        <div class="productVisual" role="img" aria-label="Visual abstracto del producto">
+          <div class="stone" aria-hidden="true"></div>
+          <div class="stone" aria-hidden="true"></div>
+          <div class="pvText">
+            <div class="pvTitle">ORVANE ZenStone DUO</div>
+            <div class="pvMeta">Secado rápido · Alta absorción · Diseño limpio</div>
+          </div>
+        </div>
+
+        <div class="miniGrid">
+          <div class="mini">
+            <strong>Material</strong>
+            <span>Piedra diatomita (superficie rígida y absorbente).</span>
+          </div>
+          <div class="mini">
+            <strong>Formato</strong>
+            <span>Pack DUO (2 unidades).</span>
+          </div>
+          <div class="mini">
+            <strong>Uso</strong>
+            <span>Salida de ducha: absorbe y evapora en segundos.</span>
+          </div>
+          <div class="mini">
+            <strong>Estilo</strong>
+            <span>Tonos naturales, diseño moderno, sin sobrecarga visual.</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="producto">
+    <h2 class="sectionTitle">Producto</h2>
+    <div class="grid2">
+      <div class="card">
+        <p>
+          ORVANE crea productos funcionales, duraderos y estéticos que aportan calma al hogar.
+          ZenStone DUO es la pieza inicial: minimalismo útil, pensado para el día a día.
+        </p>
+      </div>
+      <div class="card">
+        <p>
+          Ideal para baños modernos: reduce la sensación de humedad, mantiene el espacio más ordenado
+          y se integra visualmente con tonos naturales.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="instrucciones">
+    <h2 class="sectionTitle">Instrucciones de uso y mantenimiento</h2>
+    <div class="grid2">
+      <div class="card">
+        <ul class="list" aria-label="Uso">
+          <li class="li">
+            <div class="icon" aria-hidden="true">1</div>
+            <div class="liText"><b>Colocación:</b> Ponga la alfombra sobre una superficie plana y seca.</div>
+          </li>
+          <li class="li">
+            <div class="icon" aria-hidden="true">2</div>
+            <div class="liText"><b>Uso:</b> Al salir de la ducha, pise normalmente.</div>
+          </li>
+          <li class="li">
+            <div class="icon" aria-hidden="true">3</div>
+            <div class="liText"><b>Resultado:</b> El agua se absorberá y evaporará en segundos.</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <ul class="list" aria-label="Mantenimiento">
+          <li class="li">
+            <div class="icon" aria-hidden="true">✓</div>
+            <div class="liText"><b>Secado:</b> No necesita colgarse; si se humedece mucho, colóquela en vertical unos minutos.</div>
+          </li>
+          <li class="li">
+            <div class="icon" aria-hidden="true">✓</div>
+            <div class="liText"><b>Limpieza básica:</b> Pase un paño húmedo; evite detergentes agresivos o químicos fuertes.</div>
+          </li>
+          <li class="li">
+            <div class="icon" aria-hidden="true">✓</div>
+            <div class="liText"><b>Manchas:</b> Use la lija incluida suavemente y retire el polvo con un paño seco.</div>
+          </li>
+          <li class="li">
+            <div class="icon" aria-hidden="true">!</div>
+            <div class="liText"><b>Recomendaciones:</b> No doblar; no usar en exterior; evitar golpes fuertes.</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="garantia">
+    <h2 class="sectionTitle">Garantía ORVANE</h2>
+    <div class="card">
+      <p>
+        Producto cubierto por garantía frente a defectos de fabricación.
+        Si necesitas ayuda con tu ZenStone DUO, contáctanos y te asistimos.
+      </p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2 class="sectionTitle">Contacto</h2>
+    <div class="grid2">
+      <div class="card">
+        <p>
+          Email de soporte: <a href="mailto:contacto@orvane.org"><b>contacto@orvane.org</b></a><br/>
+          Horario recomendado: responde cuando te sea posible (ideal incluir en el futuro una franja).
+        </p>
+      </div>
+      <div class="card">
+        <p>
+          Consejo para el QR: guarda esta página como destino del QR del empaque, así el cliente siempre
+          encuentra las instrucciones actualizadas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <div class="pill">© <span id="year"></span> ORVANE</div>
+      <div class="pill">Simplicidad · Calidad · Funcionalidad · Diseño consciente · Honestidad</div>
+    </div>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  const EMAIL = "contacto@orvane.org";
+
+  const toastEl = document.getElementById("toast");
+  const yearEl = document.getElementById("year");
+  yearEl.textContent = new Date().getFullYear();
+
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(()=> toastEl.classList.remove("show"), 1800);
+  }
+
+  document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+    try{
+      await navigator.clipboard.writeText(EMAIL);
+      toast("Email copiado: " + EMAIL);
+    }catch(e){
+      // fallback
+      const t = document.createElement("textarea");
+      t.value = EMAIL;
+      document.body.appendChild(t);
+      t.select();
+      document.execCommand("copy");
+      document.body.removeChild(t);
+      toast("Email copiado: " + EMAIL);
+    }
+  });
+</script>
+</body>
+</html>
